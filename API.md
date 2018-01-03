@@ -4,7 +4,7 @@
 
 Group 1:
 - `OrbitalElements`
-- |----`KeplerElements` (`e`, `a1?`, `i`, `Omega`, `omega`, `M0`) the (eccentricity, semimajor axis, inclination, longitude of ascending node, argument of periapsis, mean anomaly at some reference time)
+- |----`KeplerElements` (`e`, `a`, `i`, `Omega`, `omega`, `M0`) the (eccentricity, semimajor axis, inclination, longitude of ascending node, argument of periapsis, mean anomaly at some reference time)
 - |----`DelaunayElements` (`l`, `omega`, `Omega`, ...)??
 - |----`TheJokerElements`? (`e`, `P`, ...)
 
